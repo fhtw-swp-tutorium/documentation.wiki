@@ -9,7 +9,7 @@ Bei technischen Problemen, die mit der Ausführung des check-swp-project Tools z
 
 In diesem Wiki finden Sie folgende Informationen:
 
-- Unter Punkt 2 wird beschrieben, wie die automatische Bewertung der Abgabe funktioniert und was Sie dafür beachten müssen. Außerdem wir erklärt, welche Eigenheiten sich für die jeweilige Programmiersprache (Java/.net) ergeben und wie Sie selbst das check-swp-project Tool ausführen können, um Ihr Programm zu überprüfen.
+- Unter Punkt 2 wird beschrieben, wie die automatische Bewertung der Abgabe funktioniert und was Sie dafür beachten müssen. Außerdem wir erklärt, welche Eigenheiten sich für die jeweilige Programmiersprache (`Java`/`.net`) ergeben und wie Sie selbst das check-swp-project Tool ausführen können, um Ihr Programm zu überprüfen.
 
 - Unter Punkt 3 finden Sie die Angaben zu den einzelnen Übungen, welche Sie im Laufe dieses Semester implementieren werden. 
 
