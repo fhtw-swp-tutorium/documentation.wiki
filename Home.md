@@ -3,7 +3,7 @@
 Dieses Repository bietet eine Dokumentation für Ihre bevorstehende Lehrveranstaltung SWP. Im Laufe dieses Semester werden Sie drei Übungen implementieren. Die Angabe zu diesen Übungen finden Sie ebenfalls in diesem Repository unter dem [Punkt 3](https://github.com/fhtw-swp-tutorium/documentation/wiki/3.-%C3%9Cbungen).
 
 Sollten Sie **fachliche** Fragen zu irgendeiner Übung haben, wie zb Verständnisprobleme bei der Angabe oder Rückfragen aufgrund von Inkonsistenzen, so eröffnen Sie bitte ein [Issue](https://github.com/fhtw-swp-tutorium/documentation/issues/new) in diesesm (`documentation`) Repository.  
-Bei technischen Problemen, die mit der Ausführung des check-swp-project Tools zusammenhängen, bitte im jeweiligen Repository ein Issue eröffnen. [Java](https://github.com/fhtw-swp-tutorium/java/issues/new) / [.net](https://github.com/fhtw-swp-tutorium/dotNet/issues/new)
+Bei technischen Problemen, die mit der Ausführung des check-swp-project Tools zusammenhängen, bitte im jeweiligen Repository ein Issue eröffnen. [Java](https://github.com/fhtw-swp-tutorium/java-swp-test-tool/issues/new) / [.net](https://github.com/fhtw-swp-tutorium/dotNet-swp-test-tool/issues/new)
 
 # Wiki-Struktur
 
