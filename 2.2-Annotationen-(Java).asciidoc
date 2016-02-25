@@ -4,14 +4,10 @@ Damit Ihre Übung automatisiert überprüft werden kann, müssen Sie die einzeln
 
 [source,java]
 ----
-@Singleton // <1>
-public class FakeSingleton /* <2> */  { 
-   ... // <3>
+@Singleton
+public class FakeSingleton { 
+   ...
 }
 ----
-<1>. Annotation aus dem Annotation-Package
-<2>. Ihre Singleton-Klasse
-<3>. Implementierung des Singletons
-
 Eine **genaue Beschreibung**, welche Patterns wie zu annotieren sind, finden Sie in den jeweiligen Übungen.
 Jede Annotation ist außerdem mit einer Dokumentation (JavaDoc) versehen, welche nützliche Informationen zur Anwendung beinhaltet. Nutzen Sie zum Lesen der JavaDoc Kommentare am besten die IDE Ihrer Wahl. (Hint: Jede IDE bietet einen Shortcut um sich das JavaDoc einer gewissen Klasse/Methode anzeigen zu lassen.)
