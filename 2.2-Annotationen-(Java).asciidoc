@@ -3,8 +3,9 @@ Um die Annotationen verwenden zu können, müssen Sie diese in Ihr Projekt einbi
 Damit Ihre Übung automatisiert überprüft werden kann, müssen Sie die einzelnen Patterns mit den passenden Annotationen versehen. Für ein Singleton-Pattern würde dies zum Beispiel so aussehen:
 
 [source,java]
+----
 @Singleton // <1>
-public class FakeSingleton // <2> {
+public class FakeSingleton /* <2> */  { 
    ... // <3>
 }
 ----
